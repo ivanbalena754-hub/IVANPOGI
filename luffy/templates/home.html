@@ -1,0 +1,206 @@
+<!-- Updated portfolio code with replaced image -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: white;
+        }
+        .hero {
+            background-color: rgb(209, 11, 11);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-top: 20px;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 40px;
+            text-align: center;
+            color: rgb(143, 164, 235);
+        }
+        .card {
+            border: none;
+            box-shadow: 0 4px 8px white;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .skills {
+            background-color: rgb(138, 89, 89);
+            padding: 60px 0;
+        }
+        .skill-item {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .skill-item i {
+            font-size: 3rem;
+            color: rgb(233, 229, 10);
+            margin-bottom: 15px;
+        }
+        .contact {
+            background-color: rgb(14, 33, 49);
+            color: rgb(224, 134, 134);
+            padding: 60px 0;
+        }
+        footer {
+            background-color: rgb(235, 6, 6);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .social-links a {
+            color: white;
+            margin: 0 15px;
+            font-size: 1.5rem;
+            transition: color 0.3s ease;
+        }
+        .social-links a:hover {
+            color: rgb(248, 12, 12);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">My Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to My Portfolio</h1>
+            <p>I am Ivan B. Baleña from BT2-101 and I’m a student committed to gaining hands-on experience and consistently practicing my coding skills to build meaningful projects and grow as a developer.</p>
+            <a href="#projects" class="btn btn-light btn-lg">View My Work</a>
+        </div>
+    </section>
+
+    <div class="container mt-5" id="about">
+        <div class="row align-items-center">
+
+            <div class="col-md-4 text-center">
+                <!-- NEW IMAGE INSERTED HERE -->
+                <img src="/static/images/504214555_1702305194495970_5242598549172842446_n.jpg" 
+                     alt="My Photo" class="img-fluid rounded"
+                     style="width: 250px; height: 320px; object-fit: cover; border-radius: 10px;">
+            </div>
+
+            <div class="col-md-8">
+                <h1 class="mb-4">About Me</h1>
+                <p>
+                    I'm a front-end developer dedicated to crafting innovative solutions and seamless user experiences. I turn concepts into polished, responsive, and impactful applications.
+                </p>
+                <p>
+                    Currently, I'm just a student who takes some more experience. When I'm not coding,
+                    you can find me doing my hobbies like listening to music, playing, and crochet.
+                </p>
+                <a href="#" class="btn btn-primary mt-3">Get In Touch</a>
+            </div>
+
+        </div>
+    </div>
+
+    <section id="projects" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>No projects available yet. Check back soon!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills py-5">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-4 skill-item">
+                    <i class="fab fa-java"></i>
+                    <h5>Java</h5>
+                </div>
+                <div class="col-md-4 skill-item">
+                    <i class="fab fa-figma"></i>
+                    <h5>Figma</h5>
+                </div>
+                <div class="col-md-4 skill-item">
+                    <i class="fab fa-python"></i>
+                    <h5>Python</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact py-5">
+        <div class="container">
+            <h2 class="section-title text-white">Get In Touch</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="col-md-6 d-flex align-items-center">
+                    <div>
+                        <p>Any Concerns?? Drop your message in the provided email, and also call me if you don't reach me in my email. Keep safe and God Bless!!!</p>
+                        <p><i class="fas fa-envelope"></i> navibalena06@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> +63 950-248-6413</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
